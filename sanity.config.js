@@ -5,9 +5,12 @@ import {schemaTypes} from './schemaTypes'
 
 export default defineConfig({
   name: 'default',
-  title: 'slesh-backend',
+  // title: 'slesh-backend',
+  title: 'slesh-studio',
 
-  projectId: 'sy9kyo6d',
+  // projectId: 'sy9kyo6d',
+  projectId: 'cdsx3ubn',
+
   dataset: 'production',
 
   plugins: [structureTool(), visionTool()],
